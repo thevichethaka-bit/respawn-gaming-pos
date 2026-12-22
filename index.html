@@ -182,13 +182,25 @@ body:has(.overview) .heading{display:none}
 @media(max-width:1100px){.work{grid-template-columns:1fr}.overview{grid-template-columns:1fr 1fr}.hero{grid-column:1/-1;background-position:right center;background-size:contain;background-repeat:no-repeat;background-color:#141416}.metric{padding:14px}.trend svg{max-height:210px}}
 @media(max-width:650px){aside{width:100%;padding:8px 12px}.brand img{height:48px;width:48px}.nav{margin-top:6px;display:grid;grid-template-columns:repeat(4,1fr)}.nav button{font-size:10px;flex-direction:column;padding:5px 0;gap:2px}.top{font-size:11px;flex-wrap:wrap;padding:9px 13px}.wrap{padding:9px}main{margin:0}.overview,.work{gap:8px}.hero{padding:14px}.hero h2,.hero span{margin-top:7px}.hero button{margin-top:9px}.metric:not(.hero){padding:11px}.metric h3{font-size:13px}.legend{grid-template-columns:1fr;gap:3px}.donut{width:92px;margin:8px auto}.donut strong{font-size:19px}.list .art{width:19%;height:53px}.list .content h3{font-size:13px}.list article{gap:8px}.list .action{padding:9px 5px;font-size:11px;max-width:85px}.list .ico{display:none}.list select{max-width:43%}.list .rate b{font-size:11px}.list .rate{font-size:10px}.metric h2{font-size:16px}}
 @media print{dialog[open]{background:white;color:black}}
+ .danger{background:#49232c;color:#ffb7bd;padding:9px 12px;border-radius:8px}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}
+.podium div,.score{border:1px solid var(--edge);padding:14px;background:#ffffff07;border-radius:13px;overflow-wrap:anywhere}
+.podium div:first-child{background:linear-gradient(140deg,#b5fa3530,#141511);border-color:#b5fa3555}
+.podium h3,.score .row,.leagueFields{margin:12px 0}
+.podium strong{color:var(--lime);font-size:25px}
+.score button{overflow-wrap:anywhere;min-width:0}
+summary{cursor:pointer;color:var(--lime)}
+.exitTV{display:none}
+.tv aside,.tv .top,.tv .heading,.tv .filters,.tv .actions,.tv .panel+.panel,.tv .panel .primary,.tv .sub,.tv #notice{display:none}
+.tv main{margin:0}.tv .exitTV{display:block}.tv table{font-size:clamp(16px,2vw,36px)}
+@media(max-width:650px){.podium div{padding:8px}.podium h3{font-size:14px}.nav{grid-template-columns:repeat(3,1fr)}.nav button{flex-direction:row;justify-content:center;font-size:11px}.panel{padding:12px}.actions{flex-wrap:wrap}input,select{font-size:16px}}
 </style></head><body><aside><div class="brand"><img alt="Respawn Gaming" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjQwMiAzNzggNzkyIDgzMCI+PGcgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03NDMgMzgzQTIzMCAyMzAgMCAwIDAgNzQzIDgyOFpNODUyIDM4M0EyMzAgMjMwIDAgMCAxIDg1MiA4MjhWNjc3TDgyNiA2MzJMODUyIDYwNFpNNzc1IDQxNEg4MTlWNTkzTDc3NSA2NDFaTTc3NSA2ODdMODE5IDYzOVY4MzRRNzk3IDgzNiA3NzUgODM0WiIvPjwvZz48ZyBmaWxsPSJibGFjayI+PHBhdGggZD0iTTY0NSA1NzhINjc0VjYwM0w2NTkgNjE2TDY0NSA2MDNaTTYxMiA2MDVINjM4TDY1MyA2MTlMNjM4IDYzNEg2MTJaTTY4MSA2MDVINzA3VjYzNEg2ODFMNjY2IDYxOVpNNjQ1IDYzN0w2NTkgNjIzTDY3NCA2MzdWNjYySDY0NVoiLz48Y2lyY2xlIGN4PSI5NDIiIGN5PSI1OTAiIHI9IjE1Ii8+PGNpcmNsZSBjeD0iOTEyIiBjeT0iNjIwIiByPSIxNSIvPjxjaXJjbGUgY3g9Ijk3MiIgY3k9IjYyMCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI5NDIiIGN5PSI2NTAiIHI9IjE1Ii8+PC9nPjxnIGZpbGw9IndoaXRlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik00MTIgOTg1SDUxNFYxMDMzSDQ4Nkw1MjIgMTA3NUg0OTBMNDQyIDEwMTlINDg4Vjk5OUg0MzlWMTA3NUg0MTJaIi8+PHBhdGggZD0iTTUyNyA5ODVINjI3TDYxNiA5OTlINTU0VjEwMjNINjIxVjEwMzdINTU0VjEwNjFINjE2TDYyNyAxMDc1SDUyN1oiLz48cGF0aCBkPSJNNjQ2IDk4NUg3MzZMNzI1IDk5OUg2NjVMNjYwIDEwMDVWMTAyM0g3MzNWMTA2MUw3MjEgMTA3NUg2NDFMNjI5IDEwNjFINzAxTDcwNiAxMDU2VjEwMzdINjMzVjEwMDBaIi8+PHBhdGggZD0iTTc0NCA5ODVIODQyVjEwNDNINzcxVjEwNzVINzQ0Wk03NzEgOTk5VjEwMjlIODE1Vjk5OVoiLz48cGF0aCBkPSJNODUzIDk4NUg5NTNWMTA3NUg5MjdWMTAzN0g4ODBWMTA3NUg4NTNaTTg4MCA5OTlWMTAyM0g5MjdWOTk5WiIvPjxwYXRoIGQ9Ik05NjQgOTg1SDk5MVYxMDM2TDEwMTggMTAxOEwxMDQ3IDEwMzZWOTg1SDEwNzRWMTA3NUwxMDE4IDEwMzdMOTY0IDEwNzVaIi8+PHBhdGggZD0iTTEwODQgOTg1TDExNTcgMTAzM1Y5ODVIMTE4M1YxMDc1TDExMTAgMTAyN1YxMDc1SDEwODRaIi8+PHBhdGggZD0iTTQ5NiAxMTE0SDYwMkw1OTEgMTEyOEg1MjRWMTE5MEg1NzFWMTE1NUg1OThWMTIwM0g0OTZaIi8+PHBhdGggZD0iTTYxMCAxMTE0SDcxMVYxMjAzSDY4M1YxMTY2SDYzOFYxMjAzSDYxMFpNNjM4IDExMjhWMTE1Mkg2ODNWMTEyOFoiLz48cGF0aCBkPSJNNzIyIDExMTRMNzc3IDExNTBMODMxIDExMTRWMTIwM0g4MDVWMTE1M0w3NzcgMTE3MUw3NDkgMTE1M1YxMjAzSDcyMloiLz48cGF0aCBkPSJNODQ0IDExMTRIODcxVjEyMDNIODQ0WiIvPjxwYXRoIGQ9Ik04ODMgMTExNEw5NTYgMTE2MlYxMTE0SDk4M1YxMjAzTDkxMSAxMTU1VjEyMDNIODgzWiIvPjxwYXRoIGQ9Ik05OTYgMTExNEgxMTAxTDEwOTAgMTEyOEgxMDIzVjExOTBIMTA3MFYxMTU1SDEwOTdWMTIwM0g5OTZaIi8+PC9nPjwvc3ZnPg=="></div><nav class="nav" id="nav"></nav><div class="profile"><div class="avatar">FD</div><div><b>Front desk</b><br><small>Local register</small></div></div></aside><main><header class="top"><div class="crumb">Respawn Gaming &nbsp; / &nbsp; <b id="crumb"></b></div><span class="live"><i class="dot"></i> Saved in this browser</span></header><div class="wrap"><div class="heading"><div><h1 id="title"></h1><p class="sub" id="subtitle"></p></div></div><p id="notice" role="alert"></p><section id="view"></section></div></main><dialog id="modal" aria-labelledby="modalTitle"><div class="row"><h2 id="modalTitle"></h2><button class="x" aria-label="Close" onclick="modal.close()">×</button></div><div id="body"></div></dialog>
 <script>
 'use strict';
 const stations=[['PS5 01','PlayStation 5',1000,800],['PS5 02','PlayStation 5',1000,800],['Pool Table 01','Pool table',1000,800],['Pool Table 02','Pool table',1000,800],['Racing Simulator','Racing simulator',1400,1200]];
-const paths={floor:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',history:'M3 10a9 9 0 1 1 1 7 M3 4v6h6 M12 7v5l3 2',rates:'M3 4h9l9 9-8 8-10-10z M7 8h.1',play:'M7 4l13 8-13 8z',check:'M3 12l6 6L21 6',money:'M2 5h20v14H2z M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0'};
+const paths={cup:'M6 4h12v5a6 6 0 0 1-12 0z M6 6H2v2q0 5 5 5 M18 6h4v2q0 5-5 5 M12 15v5 M8 20h8',floor:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',history:'M3 10a9 9 0 1 1 1 7 M3 4v6h6 M12 7v5l3 2',rates:'M3 4h9l9 9-8 8-10-10z M7 8h.1',play:'M7 4l13 8-13 8z',check:'M3 12l6 6L21 6',money:'M2 5h20v14H2z M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0'};
 const icon=k=>'<i class="ico"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg></i>';
-const pages=['Station floor','Session history','Rate card','Shift closing','Income & expenses','Bookings','Inventory','Backups'],icons=['floor','history','rates','money','money','history','rates','floor'];
+const pages=['Station floor','Session history','Rate card','Shift closing','Income & expenses','Bookings','Inventory','Backups','Leaderboard'],icons=['floor','history','rates','money','money','history','rates','floor','cup'];
 const key='cueclub.register.v1',empty=()=>({active:{},sales:[]}),read=()=>JSON.parse(localStorage.getItem(key)||'null')||empty();
 let data,page=0,filter='All stations', selected=0;
 const money=n=>n.toLocaleString('en-LK',{minimumFractionDigits:2,maximumFractionDigits:2}),time=ms=>new Date(ms).toLocaleString('en-GB',{timeZone:'Asia/Colombo',hour12:false}),day=ms=>time(ms).split(',')[0];
@@ -200,8 +212,8 @@ function line(a,b){return '<div class="line"><span>'+a+'</span><b>'+b+'</b></div
 function changePage(i){$('notice').textContent='';page=i;render()}
 function render(){
  $('nav').innerHTML=pages.map((p,i)=>'<button class="'+(page===i?'on':'')+'" onclick="changePage('+i+')">'+icon(icons[i])+p+'</button>').join('');
- $('crumb').textContent=pages[page];$('title').textContent=pages[page];$('subtitle').textContent=['Manage stations, track play time, and check out players.','Review payments and reprint session receipts.','Hourly prices for standard and school student sessions.','Reconcile payments collected at this register.','Review paid sales, product margins, and shop expenses.','Reserve stations and check in guests in Sri Lanka time.','Manage products, prices and low stock alerts.','Save or restore your local register.'][page];
- if(page===0)floor();else if(page===1)historyView();else if(page===2)ratesView();else if(page===3)shiftView();else if(page===4)financeView();else if(page===5)bookingsView();else if(page===6)inventoryView();else backupView()
+ $('crumb').textContent=pages[page];$('title').textContent=pages[page];$('subtitle').textContent=['Manage stations, track play time, and check out players.','Review payments and reprint session receipts.','Hourly prices for standard and school student sessions.','Reconcile payments collected at this register.','Review paid sales, product margins, and shop expenses.','Reserve stations and check in guests in Sri Lanka time.','Manage products, prices and low stock alerts.','Save or restore your local register.','Rankings from individual pool games.'][page];
+ if(page===0)floor();else if(page===1){historyView();voidHistory()}else if(page===2)ratesView();else if(page===3)shiftView();else if(page===4)financeView();else if(page===5)bookingsView();else if(page===6)inventoryView();else if(page===7)backupView();else leaderboard()
 }
 const palette=['#b5fa35','#41d675','#78a731','#f4bc5c'];
 function summarize(sales,expenses){
@@ -209,7 +221,7 @@ function summarize(sales,expenses){
  let costs=expenses.reduce((sum,e)=>sum+e.cents,0);
  let complete=true;
  for(const sale of sales){
-  const items=itemCents(sale);
+  const items=saleLines(sale).retail;
   split[Math.floor(sale.i/2)]+=Math.round(sale.total*100)-items;
   split[3]+=items;
   for(const item of sale.items||[]){
@@ -287,9 +299,142 @@ let floorDate;
 function tick(){if(page!==0)return;
  if(floorDate!==businessDate(Date.now())){floor();return}
 for(const [i,a] of Object.entries(data.active)){const el=$('rate'+i);if(el){const ms=(a.end||Date.now())-a.start;el.textContent=duration(ms)+' · LKR '+money(bill(a.rate,ms)+itemCents(a)/100)}}}
-function station(i){selected=i;const st=stations[i],a=data.active[i];if(a){sessionId=a.id;if(a.end)return checkout(i);return dialog(st[0],(a.guest?line('Guest',escapeText(a.guest)):'')+reservationNotice(i)+line('Started',time(a.start))+line('Rate',a.student?'School student':'Standard')+line('Hourly price','LKR '+money(a.rate))+orderControls(a)+'<div class="actions"><button class="primary" onclick="stopSession()">Stop timer &amp; check out</button></div>')}
+let leaguePeriod='All time';
+const periods=['All time','This week','This month'];
+function seasonStart(period){
+ const today=businessDate(Date.now());
+ if(period==='This month')return today.slice(0,7)+'-01';
+ if(period==='This week'){
+  const monday=new Date(today+'T00:00:00Z');
+  monday.setUTCDate(monday.getUTCDate()-(monday.getUTCDay()+6)%7);
+  return monday.toISOString().slice(0,10)
+ }
+ return ''
+}
+function standings(){
+ const start=seasonStart(leaguePeriod);
+ const roster=new Map();
+ for(const p of data.players||[])roster.set(p.id,{name:p.name,id:p.id,rating:1000,wins:0,losses:0,streak:0,best:0});
+ for(const game of data.games||[]){
+  if(businessDate(game.at)<start)continue;
+  const winner=roster.get(game.winner),loser=roster.get(game.loser);
+  const gain=Math.round(32/(1+10**((winner.rating-loser.rating)/400)));
+  winner.rating+=gain;
+  loser.rating-=gain;
+  winner.wins++;
+  loser.losses++;
+  winner.best=Math.max(winner.best,++winner.streak);
+  loser.streak=0
+ }
+ return [...roster.values()].filter(p=>p.wins+p.losses).sort((a,b)=>b.rating-a.rating||b.wins-a.wins||a.name.localeCompare(b.name))
+}
+function tier(score){
+ return ['Bronze','Silver','Gold','Diamond','Master','Legend'][[1000,1200,1400,1600,1800].filter(n=>score>=n).length]
+}
+function standingsHTML(rows){
+ if(!rows.length)return '<p class="sub">No ranked games in this period.</p>';
+ return '<div class="podium">'+rows.slice(0,3).map((p,i)=>`<div><small>#${i+1} · ${tier(p.rating)}</small><h3>${escapeText(p.name)}</h3><strong>${p.rating}</strong></div>`).join('')+'</div>'+
+ '<div class="tablewrap"><table><thead><tr><th>Rank</th><th>Player</th><th>Elo</th><th>Games</th><th>Wins</th><th>Losses</th><th>Win rate</th><th>Streak</th></tr></thead><tbody>'+
+ rows.map((p,i)=>`<tr><td>${i+1}</td><td>${escapeText(p.name)}</td><td>${p.rating}</td><td>${p.wins+p.losses}</td><td>${p.wins}</td><td>${p.losses}</td><td>${Math.round(100*p.wins/(p.wins+p.losses))}%</td><td>${p.streak}</td></tr>`).join('')+'</tbody></table></div>'
+}
+function leaderboard(){
+ const rows=standings();
+ const players=data.players||[];
+ $('view').innerHTML=`<div class="filters">${periods.map((label,i)=>`<button class="filter ${label===leaguePeriod?'on':''}" onclick="leaguePeriod=periods[${i}];leaderboard()">${label}</button>`).join('')}</div>
+ <section class="panel"><div class="row"><h2>Respawn Pool League</h2><button class="secondary exitTV" onclick="tvMode()">Exit TV</button><button class="primary" onclick="newPlayer()">Add player</button></div>
+ ${standingsHTML(rows)}
+ <p class="sub">Each period starts at 1,000 Elo. Record each game from an active pool table. Weeks start on Monday in Sri Lanka.</p>
+ ${rows.length?'<div class="actions"><button class="secondary" onclick="shareScores()">Share standings</button><button class="secondary" onclick="tvMode()">TV display</button></div>':''}</section>
+ <section class="panel"><h3>Player profiles</h3><div class="filters">${players.map((p,i)=>`<button class="filter" onclick="playerProfile(${i})">${escapeText(p.name)}</button>`).join('')}</div></section>`;
+}
+function newPlayer(){
+ dialog('Add player','<form id="playerForm"><label>Nickname<input required maxlength="28" id="nickname"></label><div class="actions"><button class="primary">Save player</button></div></form>');
+ $('playerForm').onsubmit=e=>{
+  e.preventDefault();
+  const name=$('nickname').value.trim();
+  update(d=>playerId(d,name,true))
+ }
+}
+function playerId(d,name,creating=false){
+ if(!name||name.length>28)throw Error('Enter a nickname for each player.');
+ const players=d.players||=[];
+ const existing=players.find(p=>p.name.toLowerCase()===name.toLowerCase());
+ if(existing&&creating)throw Error('This nickname already exists.');
+ if(existing)return existing.id;
+ const id=crypto.randomUUID();
+ players.push({id,name});
+ return id
+}
+function playerName(id){return data.players.find(p=>p.id===id).name}
+function playerProfile(i){
+ const player=data.players[i];
+ const games=(data.games||[]).filter(g=>g.winner===player.id||g.loser===player.id).reverse();
+ const history=games.map(g=>{
+  const won=g.winner===player.id;
+  return line(time(g.at), (won?'Won':'Lost')+' vs '+escapeText(playerName(won?g.loser:g.winner)))
+ });
+ dialog(player.name,line('Player ID',player.id.slice(0,8))+line('All-time games',games.length)+history.join(''))
+}
+function leagueFields(i){
+ if(i!==2&&i!==3)return '';
+ const options=(data.players||[]).map(p=>'<option>'+escapeText(p.name)+'</option>').join('');
+ return `<details class="leagueFields"><summary>Ranked pool game (optional)</summary>
+ <p class="sub">Choose existing players or enter new nicknames. Leave both blank for casual play.</p>
+ <datalist id="roster">${options}</datalist>
+ <label>Player 1<input list="roster" id="playerA" maxlength="28"></label><label>Player 2<input list="roster" id="playerB" maxlength="28"></label></details>`
+}
+function gameControls(a){
+ if(!a.pair)return '';
+ const games=(data.games||[]).filter(g=>g.session===a.id);
+ return '<section class="score"><h3>Tap the game winner</h3><div class="row">'+a.pair.map((id,i)=>`<button class="secondary" onclick="recordGame(${i})">${escapeText(playerName(id))} · ${games.filter(g=>g.winner===id).length}</button>`).join('')+'</div>'+
+ (games.length?'<button class="filter" onclick="undoGame()">Undo last game</button>':'')+'</section>'
+}
+async function recordGame(side){
+ const i=selected;
+ const pair=data.active[i].pair;
+ if(!confirm('Record a win for '+playerName(pair[side])+'?'))return;
+ if(await update(d=>{
+  const a=current(d,i);
+  if(a.end)throw Error('This session has ended.');
+  (d.games||=[]).push({session:a.id,at:Date.now(),winner:pair[side],loser:pair[1-side]})
+ }))station(i)
+}
+async function undoGame(){
+ const i=selected;
+ if(!confirm('Undo the last game at this table and recalculate rankings?'))return;
+ if(await update(d=>{
+  const index=d.games.findLastIndex(g=>g.session===current(d,i).id);
+  if(index>=0)d.games.splice(index,1)
+ }))station(i)
+}
+function tvMode(){
+ document.body.classList.toggle('tv');
+ if(document.body.classList.contains('tv'))document.documentElement.requestFullscreen?.().catch(()=>{});
+ else if(document.fullscreenElement)document.exitFullscreen()
+}
+function shareScores(){
+ const rows=standings().map(({name,rating,wins,losses,streak})=>({name,rating,wins,losses,streak}));
+ const url=new URL('https://thevichethaka-bit.github.io/respawn-gaming-pos/');
+ url.hash='league='+encodeURIComponent(JSON.stringify([leaguePeriod,time(Date.now()),rows]));
+ dialog('Share standings','<p class="sub">This link includes public nicknames and game statistics for this snapshot. Create a fresh link after new results.</p><label>Standings link<input id="shareLink" readonly></label><button class="primary" id="copyLink">Copy link</button>');
+ $('shareLink').value=url.href;
+ $('copyLink').onclick=async()=>{
+  $('shareLink').select();
+  try{await navigator.clipboard.writeText(url.href);$('copyLink').textContent='Copied'}catch{$('copyLink').textContent='Select and copy the link'}
+ }
+}
+function showSnapshot(){
+ document.body.innerHTML='<main style="margin:auto" class="wrap"><section class="panel" id="publicBoard"></section></main>';
+ try{
+  const [period,stamp,rows]=JSON.parse(decodeURIComponent(location.hash.slice(8)));
+  if(!periods.includes(period)||!Array.isArray(rows)||rows.some(p=>typeof p.name!=='string'||![p.rating,p.wins,p.losses,p.streak].every(Number.isSafeInteger)))throw Error();
+  $('publicBoard').innerHTML='<h1>Respawn Pool League</h1><p class="sub">'+period+' · '+escapeText(String(stamp))+'</p>'+standingsHTML(rows)
+ }catch{$('publicBoard').textContent='Invalid standings link.'}
+}
+
+function station(i){selected=i;const st=stations[i],a=data.active[i];if(a){sessionId=a.id;if(a.end)return checkout(i);return dialog(st[0],(a.guest?line('Guest',escapeText(a.guest)):'')+reservationNotice(i)+line('Started',time(a.start))+line('Rate',a.student?'School student':'Standard')+line('Hourly price','LKR '+money(a.rate))+gameControls(a)+orderControls(a)+'<div class="actions"><button class="primary" onclick="stopSession()">Stop timer &amp; check out</button></div>')}
  const due=upcoming(data).find(b=>b.i===i&&b.start<=Date.now());
- dialog((due?'Check in · ':'Start ')+st[0],reservationNotice(i)+'<input type="hidden" id="bookingId" value="'+(due?.id||'')+'"><label>Player rate<select id="tier"><option value="0">Standard — LKR '+money(st[2])+' / hr</option><option value="1">School student — LKR '+money(st[3])+' / hr</option></select></label><p class="sub">Partial hours are charged by elapsed time.</p><div class="actions"><button class="secondary" onclick="modal.close()">Cancel</button><button class="primary" onclick="startSession()">Start timer</button></div>')
+ dialog((due?'Check in · ':'Start ')+st[0],reservationNotice(i)+leagueFields(i)+'<input type="hidden" id="bookingId" value="'+(due?.id||'')+'"><label>Player rate<select id="tier"><option value="0">Standard — LKR '+money(st[2])+' / hr</option><option value="1">School student — LKR '+money(st[3])+' / hr</option></select></label><p class="sub">Partial hours are charged by elapsed time.</p><div class="actions"><button class="secondary" onclick="modal.close()">Cancel</button><button class="primary" onclick="startSession()">Start timer</button></div>')
 }
 let saving=false;
 async function update(fn){
@@ -368,13 +513,22 @@ function validateRegister(d){
   }
  }
  check(d&&d.active&&typeof d.active==='object'&&!Array.isArray(d.active)&&Array.isArray(d.sales));
- for(const field of ['products','shifts','bookings','expenses'])check(d[field]===undefined||Array.isArray(d[field]));
+ for(const field of ['products','shifts','bookings','expenses','players','games','voids'])check(d[field]===undefined||Array.isArray(d[field]));
+ const ids=new Set();
+ for(const p of d.players||[]){
+  check(validId(p.id)&&!ids.has(p.id)&&typeof p.name==='string'&&p.name.trim()&&p.name.length<=28);
+  ids.add(p.id)
+ }
+ for(const g of d.games||[])check(validId(g.session)&&whole(g.at)&&ids.has(g.winner)&&ids.has(g.loser)&&g.winner!==g.loser);
+ for(const v of d.voids||[])check(whole(v.at)&&typeof v.reason==='string'&&stationIndex(v.sale.i)&&amount(v.sale.total));
  for(const [i,a] of Object.entries(d.active)){
+  if(a.pair)check(['2','3'].includes(i)&&Array.isArray(a.pair)&&a.pair.length===2&&a.pair.every(id=>ids.has(id))&&a.pair[0]!==a.pair[1]);
   check(String(Number(i))===i&&stationIndex(Number(i)));
   session(a);
  }
  for(const sale of d.sales){
   session(sale);
+  check(sale.discountCents==null||whole(sale.discountCents));
   check(stationIndex(sale.i)&&whole(sale.end)&&whole(sale.paid)&&amount(sale.total)&&amount(sale.standard));
   check(['Cash','Card','Digital payment'].includes(sale.method));
  }
@@ -394,8 +548,8 @@ async function restoreBackup(event){
   validateRegister(source);
   if(!confirm('Restore '+source.sales.length+' payments and '+Object.keys(source.active).length+' open bills from '+time(backup.saved)+'?'))return;
   const restored=await update(d=>{
-   if(Object.keys(d.active).length||['sales','expenses','shifts','bookings','products'].some(k=>d[k]?.length))throw Error('This register already contains records. Restore into an empty register.');
-   for(const k of ['active','sales','products','bookings','expenses','shifts'])if(source[k])d[k]=source[k];
+   if(Object.keys(d.active).length||['sales','expenses','shifts','bookings','products','players','games','voids'].some(k=>d[k]?.length))throw Error('This register already contains records. Restore into an empty register.');
+   for(const k of ['active','sales','products','bookings','expenses','shifts','players','games','voids'])if(source[k])d[k]=source[k];
   });
   if(restored)changePage(0);
  }catch(error){
@@ -403,9 +557,84 @@ async function restoreBackup(event){
  }
 }
 let sessionId;function current(d,i){const a=d.active[i];if(!a||a.id!==sessionId)throw Error('Reopen the station to see its latest session.');return a}
-async function startSession(){const bookingId=$('bookingId').value;const i=selected,s=$('tier').value==='1';await update(d=>{if(d.active[i])throw Error('This station is already in use.');d.active[i]={guest:checkIn(d,i,bookingId),id:crypto.randomUUID(),start:Date.now(),student:s,rate:stations[i][s?3:2]}})}
+async function startSession(){const bookingId=$('bookingId').value;const i=selected,s=$('tier').value==='1';await update(d=>{if(d.active[i])throw Error('This station is already in use.');const names=[$('playerA')?.value.trim(),$('playerB')?.value.trim()];
+ let pair;
+ if(names.some(Boolean)){
+  pair=names.map(name=>playerId(d,name));
+  if(pair[0]===pair[1])throw Error('Choose two different players.');
+ }
+ d.active[i]={pair,guest:checkIn(d,i,bookingId),id:crypto.randomUUID(),start:Date.now(),student:s,rate:stations[i][s?3:2]}})}
 async function stopSession(){const i=selected;sessionId=data.active[i].id;if(await update(d=>{const a=current(d,i);a.end=a.end||Date.now()}))checkout(i)}
-function checkout(i){selected=i;const a=data.active[i];sessionId=a.id;const r=receipt(i,a);dialog('Checkout · '+stations[i][0],details(r)+orderButton()+'<label>Payment method<select id="method"><option>Cash</option><option>Card</option><option>Digital payment</option></select></label><div class="actions"><button class="primary" onclick="pay()">Record payment</button></div>')}
+const discounts=new Map();
+function checkout(i){
+ selected=i;
+ const session=data.active[i];
+ sessionId=session.id;
+ const bill=receipt(i,session);
+ dialog('Checkout · '+stations[i][0],orderButton()+
+ `<form id="settle"><label>Discount amount (LKR)<input type="number" id="discount" min="0" max="${bill.total}" step="0.01" placeholder="0.00"></label>
+ <div id="breakdown"></div>
+ <label>Payment method<select id="method"><option>Cash</option><option>Card</option><option>Digital payment</option></select></label>
+ <div class="actions"><button class="primary">Record payment</button></div></form>`);
+ const field=$('discount');
+ field.value=discounts.get(session.id)||'';
+ field.oninput=()=>{
+  discounts.set(session.id,field.value);
+  $('breakdown').innerHTML=field.validity.valid?details(receipt(i,session,discountAmount())):'<p role="alert">Enter a valid discount from zero to '+lkr(Math.round(bill.total*100))+'.</p>';
+ };
+ field.oninput();
+ $('settle').onsubmit=e=>{e.preventDefault();pay()}
+}
+function discountAmount(){return Math.round(Number($('discount').value)*100)}
+function saleLines(sale){
+ const items=sale.items||[];
+ const discount=sale.discountCents||0;
+ const gross=Math.round(sale.total*100)+discount;
+ let cumulative=gross-itemCents(sale);
+ const net=value=>gross?Math.round(value*(gross-discount)/gross):0;
+ const station=net(cumulative);
+ const products=items.map(item=>{
+  const before=net(cumulative);
+  cumulative+=item.quantity*item.cents;
+  return net(cumulative)-before
+ });
+ return {station,products,retail:Math.round(sale.total*100)-station}
+}
+function deleteBill(index){
+ const sale=data.sales[index];
+ dialog('Delete settled bill?',details(sale)+
+ `<form id="voidForm"><p class="sub">This voids the sale and adjusts reports and shift totals. Handle any actual refund separately.</p>
+ <label>Reason<input required maxlength="140" id="reason" pattern=".*\\S.*"></label>
+ ${sale.items?.some(item=>item.tracked)?'<label>Inventory<select id="returnItems" required><option value="">Choose stock treatment</option><option value="yes">Return tracked items to stock</option><option value="no">Items were kept by customer</option></select></label>':''}
+ <div class="actions"><button type="button" class="secondary" onclick="modal.close()">Cancel</button><button class="danger" type="submit">Confirm deletion</button></div></form>`);
+ $('voidForm').onsubmit=e=>{
+  e.preventDefault();
+  const restock=$('returnItems')?.value==='yes';
+  const reason=$('reason').value.trim();
+  update(d=>{
+   const position=d.sales.findIndex(r=>r.id===sale.id);
+   if(position<0||!reason)throw Error('Check this bill and the reason.');
+   const [removed]=d.sales.splice(position,1);
+   if(restock){
+    for(const item of removed.items.filter(p=>p.tracked)){
+     const product=d.products?.find(p=>sameProduct(p,item));
+     if(!Number.isInteger(product?.stock))throw Error('Check the inventory entry for '+item.name);
+     product.stock+=item.quantity
+    }
+   }
+   if(removed.shift){
+    const shift=d.shifts?.find(s=>s.at===removed.shift);
+    if(shift)shift.total=d.sales.filter(r=>r.shift===removed.shift).reduce((sum,r)=>sum+Math.round(r.total*100),0)/100
+   }
+   (d.voids||=[]).unshift({sale:removed,reason,restock,at:Date.now()})
+  })
+ }
+}
+function voidHistory(){
+ if(!data.voids?.length)return;
+ $('view').insertAdjacentHTML('beforeend','<details class="panel"><summary>Deleted bills ('+data.voids.length+')</summary>'+
+ data.voids.map(v=>line(time(v.at)+' · '+stations[v.sale.i][0]+' · '+escapeText(v.reason)+(v.restock?' · Restocked':''),lkr(Math.round(v.sale.total*100)))).join('')+'</details>')
+}
 function itemCents(session){
  return (session.items||[]).reduce((sum,item)=>sum+item.cents*item.quantity,0)
 }
@@ -458,17 +687,19 @@ async function removeItem(id){
  if(removed?.tracked)d.products.find(p=>sameProduct(p,removed)).stock+=removed.quantity;
  session.items=session.items.filter(item=>item.id!==id)}))editOrder()
 }
-function receipt(i,a){
+function receipt(i,a,discountCents=0){
  const ms=a.end-a.start,playCharge=bill(a.rate,ms);
- return {...a,i,standard:bill(stations[i][2],ms),playCharge,total:(Math.round(playCharge*100)+itemCents(a))/100}
+ const gross=Math.round(playCharge*100)+itemCents(a);
+ if(!Number.isSafeInteger(discountCents)||discountCents<0||discountCents>gross)throw Error('Check the discount amount.');
+ return {...a,i,standard:bill(stations[i][2],ms),playCharge,discountCents,total:(gross-discountCents)/100}
 }
 function details(r){
  const playCharge=r.playCharge??r.total;
- return line('Station',stations[r.i][0])+line('Player rate',r.student?'School student':'Standard')+line('Play time',duration(r.end-r.start))+line('Standard play charge','LKR '+money(r.standard))+(r.student?line('Student savings','LKR '+money(r.standard-playCharge)):'')+(r.items?.length?line('Play time charge','LKR '+money(playCharge))+itemLines(r)+line('Items subtotal','LKR '+money(itemCents(r)/100)):'')+line('Total','LKR '+money(r.total))
+ return line('Station',stations[r.i][0])+line('Player rate',r.student?'School student':'Standard')+line('Play time',duration(r.end-r.start))+line('Standard play charge','LKR '+money(r.standard))+(r.student?line('Student savings','LKR '+money(r.standard-playCharge)):'')+(r.items?.length?line('Play time charge','LKR '+money(playCharge))+itemLines(r)+line('Items subtotal','LKR '+money(itemCents(r)/100)):'')+(r.discountCents?line('Subtotal',lkr(Math.round(r.total*100)+r.discountCents))+line('Bill discount','− '+lkr(r.discountCents)):'')+line('Total','LKR '+money(r.total))
 }
-async function pay(){const i=selected,method=$('method').value;let r;if(await update(d=>{const a=current(d,i);if(!a.end)throw Error('Stop the timer before payment.');r={...receipt(i,a),method,paid:Date.now()};d.sales.unshift(r);delete d.active[i]}))showReceipt(r)}
+async function pay(){const i=selected,method=$('method').value,deduction=discountAmount();let r;if(await update(d=>{const a=current(d,i);if(!a.end)throw Error('Stop the timer before payment.');r={...receipt(i,a,deduction),method,paid:Date.now()};d.sales.unshift(r);delete d.active[i]})){discounts.delete(r.id);showReceipt(r)}}
 function showReceipt(r){dialog('Payment receipt',line('Paid',time(r.paid))+details(r)+line('Payment method',r.method)+'<div class="actions"><button class="secondary" onclick="window.print()">Print receipt</button><button class="primary" onclick="modal.close()">Done</button></div>')}
-function historyView(){$('view').innerHTML='<div class="panel tablewrap">'+(data.sales.length?'<table><thead><tr><th>Paid at</th><th>Station</th><th>Payment</th><th>Total</th><th></th></tr></thead><tbody>'+data.sales.map((r,j)=>'<tr><td>'+time(r.paid)+'</td><td>'+stations[r.i][0]+'</td><td>'+r.method+'</td><td>LKR '+money(r.total)+'</td><td><button class="secondary" onclick="showReceipt(data.sales['+j+'])">Receipt</button></td></tr>').join('')+'</tbody></table>':'<h3>No payments yet</h3><p class="sub">Paid sessions will appear here after checkout.</p>')+'</div>'}
+function historyView(){$('view').innerHTML='<div class="panel tablewrap">'+(data.sales.length?'<table><thead><tr><th>Paid at</th><th>Station</th><th>Payment</th><th>Total</th><th></th></tr></thead><tbody>'+data.sales.map((r,j)=>'<tr><td>'+time(r.paid)+'</td><td>'+stations[r.i][0]+'</td><td>'+r.method+'</td><td>LKR '+money(r.total)+'</td><td><button class="secondary" onclick="showReceipt(data.sales['+j+'])">Receipt</button> <button class="danger" onclick="deleteBill('+j+')">Delete bill</button></td></tr>').join('')+'</tbody></table>':'<h3>No payments yet</h3><p class="sub">Paid sessions will appear here after checkout.</p>')+'</div>'}
 function ratesView(){$('view').innerHTML='<div class="panel tablewrap"><table><thead><tr><th>Activity</th><th>Standard / hour</th><th>School student / hour</th></tr></thead><tbody>'+[0,2,4].map(i=>'<tr><td>'+stations[i][1]+'</td><td>LKR '+money(stations[i][2])+'</td><td>LKR '+money(stations[i][3])+'</td></tr>').join('')+'</tbody></table></div>'}
 function shiftView(){
  const sales=data.sales.filter(r=>!r.shift),closed=data.shifts||[];
@@ -490,7 +721,7 @@ function financeView(){
  const missing=[];
  for(const sale of sales){
   collected+=Math.round(sale.total*100);
-  retail+=itemCents(sale);
+  retail+=saleLines(sale).retail;
   for(const item of sale.items||[]){
    if(Number.isInteger(item.costCents))cost+=item.costCents*item.quantity;
    else missing.push({sale,item})
@@ -556,10 +787,10 @@ function reservationNotice(i){
 function bookingsView(){
  const bookings=upcoming(data);
  $('view').innerHTML='<div class="panel"><div class="row"><h3>Upcoming bookings</h3><button class="primary" onclick="bookStation()">New booking</button></div>'+
- (bookings.length?bookings.map((b,n)=>'<div class="line"><span><b>'+stations[b.i][0]+' · '+escapeText(b.name)+'</b><br>'+time(b.start)+' · '+(b.end-b.start)/60000+' min'+(data.active[b.i]?' · Station occupied':'')+'</span><div><button class="secondary" data-cancel="'+n+'">Cancel</button> '+(!data.active[b.i]&&b.start<=Date.now()?'<button class="primary" onclick="station('+b.i+')">Check in</button>':'')+'</div></div>').join(''):'<p class="sub">No upcoming bookings.</p>')+'</div>';
+ (bookings.length?bookings.map((b,n)=>'<div class="line"><span><b>'+stations[b.i][0]+' · '+escapeText(b.name)+'</b><br>'+time(b.start)+' · '+(b.end-b.start)/60000+' min'+(data.active[b.i]?' · Station occupied':'')+'</span><div><button class="secondary" data-cancel="'+n+'">Delete booking</button> '+(!data.active[b.i]&&b.start<=Date.now()?'<button class="primary" onclick="station('+b.i+')">Check in</button>':'')+'</div></div>').join(''):'<p class="sub">No upcoming bookings.</p>')+'</div>';
  document.querySelectorAll('[data-cancel]').forEach(btn=>btn.onclick=()=>{
   const b=bookings[btn.dataset.cancel];
-  if(confirm('Cancel the booking for '+b.name+'?'))update(d=>{d.bookings=d.bookings.filter(row=>row.id!==b.id)})
+  if(confirm('Delete the booking for '+b.name+'?'))update(d=>{d.bookings=d.bookings.filter(row=>row.id!==b.id)})
  })
 }
 function bookStation(){
@@ -643,8 +874,9 @@ function performanceReport(sales,period,expenses){
   groups.set(key,row)
  }
  for(const sale of sales){
-  add('Station',stations[sale.i][0],1,Math.round(sale.total*100)-itemCents(sale),0);
-  for(const item of sale.items||[])add(item.category,item.name,item.quantity,item.cents*item.quantity,item.costCents==null?null:item.costCents*item.quantity)
+  const allocation=saleLines(sale);
+  add('Station',stations[sale.i][0],1,allocation.station,0);
+  (sale.items||[]).forEach((item,i)=>add(item.category,item.name,item.quantity,allocation.products[i],item.costCents==null?null:item.costCents*item.quantity))
  }
  const rows=[...groups.values()].sort((a,b)=>b.revenue-a.revenue);
  const fields=['Type','Name','Count','Sales (LKR)','Cost (LKR)','Before overhead (LKR)'];
@@ -680,10 +912,12 @@ setInterval(()=>{
   if(page===0||page===5)render()
  }
 },1000);
+if(location.hash.startsWith("#league=")){showSnapshot()}else{
 try{
  data=read();
  render();
  setInterval(tick,1000);
 }catch(error){showStorageError()}
 window.addEventListener('storage',e=>{if(e.key===key||e.key===null){try{data=read();modal.close();render()}catch{showStorageError()}}});
+}
 </script></body></html>
